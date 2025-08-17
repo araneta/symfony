@@ -1,0 +1,13 @@
+analyze
+  vendor/bin/phpstan analyse src
+supabase
+  pos2  zUq9sJV604RuX7Ha
+
+
+php schema-generator.php \
+    --database=pos \
+    --user=pos \
+    --password=P@ssw0rd \
+    --output=src/Schema \
+    --namespace="App\Schema" \
+    --verbose
